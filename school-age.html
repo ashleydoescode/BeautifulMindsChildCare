@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the Zoo school-age classroom for children ages 5 to 12 at Beautiful Minds Child Care in Eau Claire, Wisconsin.">
+    <title>Zoo School Age | Beautiful Minds Child Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .classroom-hero { padding: 5rem 20px; background: linear-gradient(135deg, #f5edf7, #e5f0d5); }
+        .classroom-hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 0.7fr); align-items: center; gap: 3rem; max-width: 1000px; margin: auto; }
+        .classroom-kicker { margin-bottom: .75rem; color: #6f3683; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+        .classroom-hero h1 { margin-bottom: 1rem; color: #6f3683; font-size: clamp(2.2rem, 5vw, 3.5rem); }
+        .classroom-hero p { max-width: 650px; font-size: 1.1rem; line-height: 1.8; }
+        .classroom-art { width: 100%; max-height: 280px; object-fit: contain; }
+        .classroom-details { padding: 4rem 20px; }
+        .classroom-details-inner { max-width: 900px; margin: auto; }
+        .classroom-details h2 { margin-bottom: 1rem; color: #6f3683; font-size: clamp(1.7rem, 3vw, 2.3rem); }
+        .classroom-details p { margin-bottom: 1.25rem; line-height: 1.8; }
+        .classroom-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 2rem; }
+        .classroom-actions .text-link { color: #6f3683; font-weight: 700; }
+        @media (max-width: 700px) { .classroom-hero-inner { grid-template-columns: 1fr; gap: 1.5rem; } .classroom-art { max-width: 300px; margin: auto; } }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container"><div class="nav-wrapper">
+            <a class="logo-section" href="index.html" style="text-decoration:none"><img src="logo.jpg" alt="Beautiful Minds Child Care Logo" class="logo-img"><span class="logo-text"><h1>Beautiful Minds</h1><span class="tagline">Child Care Center</span></span></a>
+            <nav class="nav-menu" aria-label="Main navigation"><ul>
+                <li><a href="index.html#home">Home</a></li><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#team">Our Team</a></li><li><a href="index.html#contact">Contact</a></li>
+            </ul></nav>
+            <button class="hamburger" type="button" onclick="toggleMenu()" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div></div>
+    </header>
+    <main>
+        <section class="classroom-hero"><div class="classroom-hero-inner">
+            <div><p class="classroom-kicker">A Classroom for Every Stage</p><h1>Zoo</h1><p>Our school-age group offers children a welcoming place to stay connected, feel valued, and continue growing as part of the Beautiful Minds community.</p><p><strong>School age: 5–12 years</strong></p></div>
+            <img class="classroom-art" src="icon thoughts 4.png" alt="Zoo school-age classroom illustration">
+        </div></section>
+        <section class="classroom-details"><div class="classroom-details-inner">
+            <h2>School-age care</h2><p>The Zoo classroom serves children ages 5 to 12. We believe every child deserves to feel safe, seen, celebrated, and supported, and we partner with families to help each child thrive.</p>
+            <h2>Connect with our team</h2><p>Contact us to learn more about the Zoo classroom, availability, or how the program may fit your family’s needs.</p>
+            <div class="classroom-actions"><a class="cta-button" href="index.html#contact">Ask about this classroom</a><a class="text-link" href="index.html#programs">← Explore all classrooms</a></div>
+        </div></section>
+    </main>
+    <footer class="footer"><div class="container"><div class="footer-content">
+        <div class="footer-logo"><img src="logo.png" alt="Beautiful Minds Child Care Logo" class="logo-img"><div><h4>Beautiful Minds</h4><p>Serving Eau Claire families since 2012 — where every child is seen, loved, celebrated, and valued.</p></div></div>
+        <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html#home">Home</a></li><li><a href="index.html#programs">Programs</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+        <div class="footer-section"><h4>Contact</h4><p>2821 Fairfax Street<br>Eau Claire, WI 54703</p><p><a href="tel:+17158344360">(715) 834-4360</a></p><p><a href="mailto:admin@bmindscc.com">admin@bmindscc.com</a></p></div>
+    </div><div class="footer-bottom"><p>&copy; 2012-2026 Beautiful Minds Child Care. All rights reserved.</p></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>
