@@ -4,11 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn about the Zoo school-age classroom for children ages 5 to 12 at Beautiful Minds Child Care in Eau Claire, Wisconsin.">
-    <title>Zoo School Age | Beautiful Minds Child Care</title>
+    <title>Zoo – School Age- | Beautiful Minds Child Care</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        .classroom-hero { padding: 5rem 20px; background: linear-gradient(135deg, #f5edf7, #e5f0d5); }
+        .classroom-hero {
+            padding: 5rem 20px;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.84)),
+                url("Background idea.png");
+            background-repeat: repeat, repeat;
+            background-size: auto, 320px auto;
+            background-position: center, top left;
+        }
         .classroom-hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 0.7fr); align-items: center; gap: 3rem; max-width: 1000px; margin: auto; }
         .classroom-kicker { margin-bottom: .75rem; color: #6f3683; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
         .classroom-hero h1 { margin-bottom: 1rem; color: #6f3683; font-size: clamp(2.2rem, 5vw, 3.5rem); }
@@ -18,7 +26,9 @@
         .classroom-details-inner { max-width: 900px; margin: auto; }
         .classroom-details h2 { margin-bottom: 1rem; color: #6f3683; font-size: clamp(1.7rem, 3vw, 2.3rem); }
         .classroom-details p { margin-bottom: 1.25rem; line-height: 1.8; }
-        .classroom-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 2rem; }
+        .room-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 2rem 0 3rem; list-style: none; }
+        .room-list li { padding: 1.25rem; border-left: 4px solid #82c142; border-radius: 12px; background: #f8f9fa; color: #6f3683; font-weight: 700; }
+        .classroom-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
         .classroom-actions .text-link { color: #6f3683; font-weight: 700; }
         @media (max-width: 700px) { .classroom-hero-inner { grid-template-columns: 1fr; gap: 1.5rem; } .classroom-art { max-width: 300px; margin: auto; } }
     </style>
